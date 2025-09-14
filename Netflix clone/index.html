@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+
+<body style="background-color: black; color: white;">
+    <div class="header">
+        <nav>
+            <img src="./assets/Brand/logo.png" alt="logo" class="logo">
+            <div class="drop-sign">
+                <form action="#">
+                    <select name="lang" id="lang">
+                        <option value="English">English</option>
+                        <option value="Hindi">हिन्दी</option>
+                    </select>
+                    <button class="btn-sign-in" type="submit">Sign-In</button>
+                </form>
+            </div>
+        </nav>
+        <div class="header-content" Style="color: white;">
+            <h1>Unlimited movies, TV shows and more.</h1>
+            <h2>Starts at $149. Cancel anytime.</h2>
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+            <form class="email-signup">
+                <input type="email" placeholder="Email address" required maxlength="30">
+                <button type="submit">Get Started</button>
+            </form>
+        </div>
+    </div><hr class="hr"/>
+    
+    <div class="trending">
+      <h2>Trending Now </h2>
+    </div>
+
+   <div id="netflixCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="d-flex gap-5">
+          <img src="./assets/Movies card/one.jpeg" class="d-block" width="205" alt="Movie 1">
+          <img src="./assets/Movies card/two.jpeg" class="d-block" width="205" alt="Movie 2">
+          <img src="./assets/Movies card/three.jpeg" class="d-block" width="205" alt="Movie 3">
+          <img src="./assets/Movies card/seven.jpeg" class="d-block" width="205" alt="Movie 7">
+          <img src="./assets/Movies card/two.jpeg" class="d-block" width="205" alt="Movie 8">
+          
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="d-flex gap-5">
+          <img src="./assets/Movies card/four.jpeg" class="d-block" width="205" alt="Movie 4">
+          <img src="./assets/Movies card/five.jpeg" class="d-block" width="205" alt="Movie 5">
+          <img src="./assets/Movies card/six.jpeg" class="d-block" width="205" alt="Movie 6">
+          <img src="./assets/Movies card/two.jpeg" class="d-block" width="205" alt="Movie 8">
+          <img src="./assets/Movies card/three.jpeg" class="d-block" width="205" alt="Movie 9">
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#netflixCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#netflixCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</div>
+<div class="join">
+  <h2>More reasons to join</h2>
+</div>
+
+<div class="card-container">
+  <div class="card"><h2>Enjoy on your TV</h2><br>
+    <h3>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</h3></div>
+  <div class="card"><h2>Download your shows to watch offline</h2><br>
+    <h3>Save your favourites easily and always have something to watch.</h3></div>
+  <div class="card"><h2>Watch everywhere</h2><br>
+  <h3>Stream unlimited movies and TV shows on your phone, tablet, laptop and TV.</h3></div>
+  <div class="card"><h2>Create profiles for kids</h2><br>
+  <h3>Send kids on adventures with their favourite characters in a space made just for them — free with your membership.</h3></div>
+</div>
+
+<div class="faq">
+  <h2>Frequently Asked Questions</h2>
+</div>
+
+<div class="accordion text-white" id="accordionPanelsStayOpenExample">
+  <div class="accordion-item bg-dark text-white">
+    <h2 class="accordion-header text-white" id="panelsStayOpen-headingOne">
+      <button class="accordion-button bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne">
+        <p>What is Netflix?</p>
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse collapse" aria-labelledby="panelsStayOpen-headingOne">
+      <div class="accordion-body">
+      <p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries on thousands of internet-connected devices. <br> <br>
+      You can watch as much as you want, whenever you want, without a single ad – all for one low monthly price. There's always something new to discover, and new TV shows and movies are added every week!</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item bg-dark text-white">
+    <h2 class="accordion-header text-white" id="panelsStayOpen-headingTwo">
+      <button class="accordion-button bg-dark text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+       <p>How much does Netflix cost?</p>
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingTwo">
+      <div class="accordion-body">
+        <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item bg-dark text-white">
+    <h2 class="accordion-header text-white" id="panelsStayOpen-headingthree">
+      <button class="accordion-button bg-dark text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapsethree" aria-expanded="false" aria-controls="panelsStayOpen-collapsethree">
+       <p>What can I watch on Netflix?</p>
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapsethree" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingthree">
+      <div class="accordion-body">
+        <p>Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item bg-dark text-white">
+    <h2 class="accordion-header text-white" id="panelsStayOpen-headingfour">
+      <button class="accordion-button bg-dark text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapsefour" aria-expanded="false" aria-controls="panelsStayOpen-collapsefour">
+       <p>How do I cancel?</p>
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapsefour" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingfour">
+      <div class="accordion-body">
+        <p>Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees start or stop your account anytime.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item bg-dark text-white">
+    <h2 class="accordion-header text-white" id="panelsStayOpen-headingfive">
+      <button class="accordion-button bg-dark text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapsefive" aria-expanded="false" aria-controls="panelsStayOpen-collapsefive">
+        <p>Where can I watch?</p>
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapsefive" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingfive">
+      <div class="accordion-body">
+        <p>Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app, including smart TVs, smartphones, tablets, streaming media players and game consoles. <br><br>
+
+You can also download your favourite shows with the iOS or Android app. Use downloads to watch while you're on the go and without an internet connection. Take Netflix with you anywhere.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="ready">
+  <h4>Ready to watch? Enter your email to create or restart your membership.</h4>
+  <form class="email-signup">
+    <input type="email" placeholder="Email address" required maxlength="30">
+    <button type="submit">Get Started</button>
+  </form>
+</div>
+<hr class="hr" style="margin-top: 40px;">
+<div class="footer">
+  <h2>Questions? call <a style="color: white;" href="#">000-800-919-1743</a></h2>
+
+
+  <div class="col-one">
+    <ul>
+    <li>FAQ</li>
+   <li>Help Centre</li>
+   <li>Account</li>
+   <li>Media Centre</li>
+  </ul>
+</div>
+  <div class="col-two">
+   <ul>
+   <li>Investor Relations</li>
+   <li>Jobs</li>
+   <li>Ways to Watch</li>
+   <li>Terms of Use</li>
+  </ul>
+</div>
+  <div class="col-three">
+    <ul>
+    <li>Privacy</li>
+   <li>Cookie Preferences</li>
+   <li>Corporate Information</li>
+   <li>Contact Us</li>
+  </ul>
+</div>
+  <div class="col-four">
+    <ul>
+    <li>Speed Test</li>
+   <li>Legal Notices</li>
+   <li>Only on Netflix</li>
+  </ul>        
+</div>
+
+</div>
+
+<div class="lang-btn">
+  <form action="#">
+    <select name="lang" id="lang">
+      <option value="English">English</option>
+      <option value="Hindi">हिन्दी</option>
+    </select>
+  </form>
+</div>
+
+<footer>Netflix India</footer>
+
+<div class="lrn-more">
+  <p>This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="#" style="font-weight: 500;">Learn more.</a></p>
+</div>
+
+
+
+    
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
